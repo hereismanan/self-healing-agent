@@ -1,6 +1,6 @@
 # Intentional bug: subtract instead of add
 def add(a, b):
-    return a - b  # BUG: should be a + b
+    return a + b
 
 
 def multiply(a, b):
